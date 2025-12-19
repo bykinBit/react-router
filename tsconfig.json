@@ -1,0 +1,33 @@
+{
+    "compilerOptions": {
+      "outDir": "./dist/",
+      "noImplicitAny": false,
+      "module": "ESNext",
+      "target": "ES2020",
+      "jsx": "react-jsx",
+      "allowJs": true,
+      "moduleResolution": "bundler",
+      "types": ["node"],
+      "typeRoots": ["./src/types", "./node_modules/@types"],
+      "allowSyntheticDefaultImports": true,
+      "esModuleInterop": true,
+      "skipLibCheck": true,
+      "strict": false,
+      "noImplicitThis": false,
+      "strictNullChecks": false,
+      "strictFunctionTypes": false,
+      "strictBindCallApply": false,
+      "strictPropertyInitialization": false,
+      "noImplicitReturns": false,
+      "noUnusedLocals": false,
+      "noUnusedParameters": false
+    },
+    "include": ["src/**/*"],
+    "ts-node": {
+      "compilerOptions": {
+        "module": "commonjs",
+        "esModuleInterop": true
+      }
+    }
+  }
+  
