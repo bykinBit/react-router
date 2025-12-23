@@ -1,7 +1,7 @@
 import React from 'react';
 import { Router, useNavigate } from '../react-router';
 import { createBrowserHistory, createHashHistory } from '../router'
-export {Routes,Route,useNavigate} from '../react-router'
+export {Routes,Route,useNavigate,Outlet} from '../react-router'
 export function BrowserRouter({ children }: { children: React.ReactNode }) {
     const historyRef = React.useRef<ReturnType<typeof createBrowserHistory> | null>(null);
     if (historyRef.current === null) {

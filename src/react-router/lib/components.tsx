@@ -1,5 +1,5 @@
 import React from "react";
-import { useRoutes } from './hooks'
+import { useOutlet, useRoutes } from './hooks'
 import { LocationContext, NavigatorContext } from "./context";
 export function Router({ children, location, navigator }: { children: React.ReactNode, location: any, navigator: any }) {
     return (
@@ -38,5 +38,9 @@ type RouteProps = {
 
 export function Route({ path: _path, element: _element, children: _children }: RouteProps): null {
     return null;
+}
+
+export function Outlet(){
+    return useOutlet();
 }
 

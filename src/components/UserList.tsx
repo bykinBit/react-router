@@ -1,12 +1,22 @@
 import React from "react";
 import { Link } from "../react-router-dom";
-function UserList(){
+import { UserAPI } from "../utils";
+function UserList() {
+    let [users,setUsers]=React.useState([]);
+    React.useEffect(()=>{
+        const users = UserAPI.list();
+        setUsers(users);
+    },[]);
     return (
         <ul>
-            <li>
-                <Link to="/user/detail/1" state={{name:'zhangsan'}}>张三</Link>
-                <Link to="/user/detail/2" state={{name:'lisi'}}>李四</Link>
-            </li>
+            {
+                users.map((user: any) => (
+                    <li key={user.id}>
+                        <Link to={`/user/detail/${user.id}`} state={user}>{user.name}</Link>
+                    </li>
+
+                ))
+            }
         </ul>
     )
 }
